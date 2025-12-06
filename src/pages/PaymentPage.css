@@ -1,0 +1,148 @@
+.payment-page .content-grid.reverse {
+    /* On desktop, maybe we want form on right? 
+     But 'reverse' class suggests customized order if needed.
+     Default grid is 2fr 1fr from UnemploymentPage.css if reused?
+     Actually this page uses 'two-columns' class but I defined it in UnemploymentPage.css. 
+     I need to make sure 'two-columns' is available globally or redefined here.
+     I should have put 'two-columns' in index.css. 
+     I'll redefine it here safely.
+  */
+    grid-template-columns: 1fr 1.5fr;
+}
+
+@media (min-width: 960px) {
+    .payment-page .content-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.5fr;
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 960px) {
+    .payment-page .content-grid {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 2rem;
+    }
+}
+
+.security-item {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.sec-icon {
+    color: var(--secondary-color);
+    background: #e3f2fd;
+    padding: 8px;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+}
+
+.security-item h4 {
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.security-item p {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+.secure-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: #f0fdf4;
+    color: #15803d;
+    padding: 1rem;
+    border-radius: 8px;
+    font-weight: 500;
+    margin-top: 2rem;
+    border: 1px dashed #15803d;
+}
+
+.location-field {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #f8f9fa;
+    padding: 0.75rem;
+    border-radius: 6px;
+    color: #555;
+    border: 1px solid #eee;
+}
+
+.payment-card {
+    border-top: 4px solid var(--primary-color);
+}
+
+.mt-2 {
+    margin-top: 1rem;
+}
+
+.success-toast {
+    background: #d4edda;
+    color: #155724;
+    padding: 1rem;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Warning Modal specific */
+.warning-modal {
+    text-align: center;
+}
+
+.warning-icon-wrapper {
+    background: #ffebeb;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+}
+
+.warning-modal h3 {
+    color: #dc3545;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.warning-note {
+    font-size: 0.85rem;
+    color: #dc3545;
+    background: #ffebeb;
+    padding: 0.5rem;
+    border-radius: 4px;
+    margin: 1rem 0 2rem;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
